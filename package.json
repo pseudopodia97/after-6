@@ -1,0 +1,13 @@
+{
+  "name": "after-6",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@createjs/tweenjs": "^2.0.0-beta.4",
+    "animejs": "^5.1.0",
+    "lottie-web": "^5.13.0",
+    "motion": "^15.0.4",
+    "ola": "^1.2.2",
+    "shifty": "^3.0.6"
+  }
+}
