@@ -1,0 +1,62 @@
+import type { Post } from "../lib/types.ts";
+
+// Drafts are visible on the site but kept out of Google and the sitemap until draft is false.
+export const posts: Post[] = [
+  {
+    slug: "koregaon-park-evening-for-two",
+    title: "Koregaon Park for two, without the usual KP bill",
+    description: "A three-stop Koregaon Park evening: a green walk, a shared cake, and one dinner worth dressing up for.",
+    date: "2026-12-30", draft: true, coverSpot: "osho-teerth-park",
+    body: [
+      { type: "paragraph", text: "KP can turn into an expensive evening by accident. You sit down for one coffee, and suddenly there’s a second place, a third place, and a bill with a service charge. So put the money in one stop and keep the other two cheap." },
+      { type: "heading", text: "Start with the walk" },
+      { type: "paragraph", text: "Begin at the park while there’s still light. It costs almost nothing and takes the pressure off talking, because there’s always a tree to point at." },
+      { type: "spot", spot: "osho-teerth-park" },
+      { type: "heading", text: "Split one cake" },
+      { type: "paragraph", text: "One slice, two forks. You’re having dinner in a bit, and this is a snack with a view of North Main Road, not a meal." },
+      { type: "photo", spot: "german-bakery", caption: "German Bakery in 2007. Expect it to look different now." },
+      { type: "spot", spot: "german-bakery" },
+      { type: "heading", text: "Then spend it on dinner" },
+      { type: "paragraph", text: "This is where most of the budget goes. If that’s too much for a weekday, stop at the cake." },
+      { type: "spot", spot: "malaka-spice" },
+    ],
+  },
+  {
+    slug: "west-pune-sunsets",
+    title: "Two west Pune sunsets, and where to eat after",
+    description: "Pashan Lake or Baner Hill for the last light, then Balewadi High Street when you both get hungry.",
+    date: "2026-12-30", draft: true, coverSpot: "pashan-lake",
+    body: [
+      { type: "paragraph", text: "If you live on this side of the city, you don’t need to cross the university circle at 6 pm to have a nice evening. Please don’t. Here are two places to catch the light, and one to fix the hunger." },
+      { type: "heading", text: "If you want to sit: the lake" },
+      { type: "paragraph", text: "Pick the lake when one of you is tired. It’s flat, it’s calm, and the birds do the entertaining." },
+      { type: "spot", spot: "pashan-lake" },
+      { type: "heading", text: "If you want to climb: the hill" },
+      { type: "paragraph", text: "Pick the hill when you’ve both been at a desk all day. Leave time to come down before dark, and take a torch even if you think you won’t need it." },
+      { type: "photo", spot: "baner-hill", caption: "The view from Baner Hill just after sunset." },
+      { type: "spot", spot: "baner-hill" },
+      { type: "heading", text: "Then eat" },
+      { type: "paragraph", text: "Balewadi High Street has enough places that you can disagree about dinner and still both be right." },
+      { type: "spot", spot: "balewadi-high-street" },
+    ],
+  },
+  {
+    slug: "fc-road-on-500",
+    title: "FC Road on ₹500: pick one, not both",
+    description: "Goodluck or Vaishali? How to do an FC Road evening for two on a small budget.",
+    date: "2026-12-30", draft: true, coverSpot: "cafe-goodluck",
+    body: [
+      { type: "paragraph", text: "Every Pune couple has a Goodluck person and a Vaishali person. On a ₹500 evening you can only keep one of them happy. Here’s how to choose, and yes, this may cause a small fight." },
+      { type: "heading", text: "Goodluck, if you want to talk" },
+      { type: "paragraph", text: "Chai and bun maska make a fine excuse to sit for a while. It’s the better choice if the evening is about the conversation." },
+      { type: "spot", spot: "cafe-goodluck" },
+      { type: "heading", text: "Vaishali, if you want to eat" },
+      { type: "paragraph", text: "This is dinner, with coffee to finish. It’s the better choice if one of you skipped lunch and has been quiet for a worrying amount of time." },
+      { type: "spot", spot: "vaishali" },
+      { type: "heading", text: "Add a free walk" },
+      { type: "paragraph", text: "Whichever you choose, the lanes around Prabhat Road are close by and cost nothing." },
+      { type: "photo", spot: "kamala-nehru-park", caption: "The jet in Kamala Nehru Park, a short walk from both." },
+      { type: "spot", spot: "kamala-nehru-park" },
+    ],
+  },
+];

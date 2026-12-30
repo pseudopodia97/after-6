@@ -7,7 +7,26 @@
     "animejs": "^5.1.0",
     "lottie-web": "^5.13.0",
     "motion": "^15.0.4",
+    "next": "^16.5.3",
     "ola": "^1.2.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "shifty": "^3.0.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test src/lib/lib.test.ts",
+    "typecheck": "tsc --noEmit"
   }
 }
